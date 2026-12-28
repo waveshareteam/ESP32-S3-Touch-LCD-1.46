@@ -39,7 +39,7 @@ Follow the [factory firmware instructions](firmware/README.md) to download and f
 
 ## 📚 Resources
 
-- [Schematic](hardware/schematic/ESP32-S3-Touch-LCD-1.46-Schematic.pdf)
+- [V2.0 schematic and component placement drawings](hardware/schematic/ESP32-S3-Touch-LCD-1.46-Schematic.pdf)
 - [Mechanical drawings](https://docs.waveshare.net/ESP32-S3-Touch-LCD-1.46/Resources-And-Documents/#hardware)
 - [Product page](https://www.waveshare.com/esp32-s3-touch-lcd-1.46.htm)
 - [Wiki](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.46)

@@ -39,7 +39,7 @@
 
 ## 📚 资料
 
-- [原理图](hardware/schematic/ESP32-S3-Touch-LCD-1.46-Schematic.pdf)
+- [V2.0 原理图与位号图](hardware/schematic/ESP32-S3-Touch-LCD-1.46-Schematic.pdf)
 - [结构资料](https://docs.waveshare.net/ESP32-S3-Touch-LCD-1.46/Resources-And-Documents/#hardware)
 - [产品页](https://www.waveshare.com/esp32-s3-touch-lcd-1.46.htm)
 - [Wiki](https://docs.waveshare.net/ESP32-S3-Touch-LCD-1.46/)
